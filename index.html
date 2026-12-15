@@ -114,66 +114,36 @@
   </nav>
 
   <!-- ===================== HERO ===================== -->
-  <section id="hero" class="section-pad">
+  <section id="hero">
     <!-- Decorative blobs -->
-    <div class="hero-bg" style="width:600px;height:600px;background:#D4AF37;top:-200px;right:-200px;"></div>
-    <div class="hero-bg" style="width:400px;height:400px;background:#1E293B;bottom:-100px;left:-100px;animation-delay:-6s;"></div>
+    <div class="hero-bg" style="width:500px;height:500px;background:#D4AF37;top:-150px;right:-80px;"></div>
+    <div class="hero-bg" style="width:280px;height:280px;background:#1a1a1a;bottom:0;left:-80px;animation-delay:-6s;"></div>
 
-    <div class="max-w-7xl mx-auto px-5 lg:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-
-        <!-- Left: Text -->
-        <div data-aos="fade-right" class="order-2 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-left">
-          <div class="status-badge mb-6">
-            <span class="status-dot"></span>
-            Available for Opportunities
-          </div>
-
-          <h1 class="font-poppins font-bold leading-tight mb-3" style="font-size: clamp(2.4rem, 5vw, 3.5rem); color: var(--text)">
-            Chahniyan<br>
-            <span style="color: var(--gold)">Regina Kasih</span>
-          </h1>
-
-          <div class="flex items-center justify-center lg:justify-start gap-2 mb-5" style="font-size: clamp(1rem, 2vw, 1.2rem); color: var(--text-muted)">
-            <span class="font-inter">I'm a </span>
-            <span id="typing-text" class="font-poppins font-semibold" style="color: var(--gold)"></span>
-            <span class="typing-cursor"></span>
-          </div>
-
-          <p class="font-inter leading-relaxed mb-8 max-w-[48ch]" style="font-size: 1rem; color: var(--text-muted)">
-            Building digital experiences through code and design. Passionate about crafting meaningful software solutions that make a difference.
-          </p>
-
-          <div class="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-            <a href="#portfolio" class="btn-gold justify-center">
-              <i data-lucide="folder-open" class="w-4 h-4"></i> View Projects
-            </a>
-            <a href="#" class="btn-outline justify-center" id="download-cv">
-              <i data-lucide="download" class="w-4 h-4"></i> Download CV
-            </a>
-            <a href="#contact" class="btn-outline justify-center">
-              <i data-lucide="mail" class="w-4 h-4"></i> Contact Me
-            </a>
-          </div>
+    <div class="hero-editorial-inner">
+      <div class="status-badge mb-8" data-aos="fade-up">
+        <span class="status-dot"></span>
+        Available for Opportunities
+      </div>
+      <div class="hero-display-name" data-aos="fade-up" data-aos-delay="50">
+        Chahniyan<br>
+        <span class="gold">Regina Kasih</span>
+      </div>
+      <div class="hero-bottom-row" data-aos="fade-up" data-aos-delay="100">
+        <div class="hero-role-line">
+          <span class="font-inter">I'm a </span>
+          <span id="typing-text" class="font-poppins font-semibold" style="color: var(--gold)"></span>
+          <span class="typing-cursor"></span>
         </div>
-
-        <!-- Right: Photo -->
-        <div class="flex justify-center lg:justify-end order-1 lg:order-2" data-aos="fade-left" data-aos-delay="150">
-          <div class="profile-wrap">
-            <div class="profile-ring"></div>
-            <div class="profile-ring-outer"></div>
-            <img src="profil.jpg" alt="Chahniyan Regina Kasih" class="profile-photo">
-
-            <!-- Floating badges -->
-            <div class="float-badge" style="top: 5%; left: -18%;">
-              <i data-lucide="code-2" class="w-3.5 h-3.5" style="color: var(--gold)"></i>
-              <span style="color: var(--text)">Web Developer</span>
-            </div>
-            <div class="float-badge" style="bottom: 8%; right: -16%;">
-              <i data-lucide="smartphone" class="w-3.5 h-3.5" style="color: var(--gold)"></i>
-              <span style="color: var(--text)">Mobile Dev</span>
-            </div>
-          </div>
+        <div class="hero-cta-row">
+          <a href="#portfolio" class="btn-gold">
+            <i data-lucide="folder-open" class="w-4 h-4"></i> View Projects
+          </a>
+          <a href="#" class="btn-outline" id="download-cv">
+            <i data-lucide="download" class="w-4 h-4"></i> Download CV
+          </a>
+          <a href="#contact" class="btn-outline">
+            <i data-lucide="mail" class="w-4 h-4"></i> Contact
+          </a>
         </div>
       </div>
     </div>
@@ -281,8 +251,8 @@
 
         <!-- Text -->
         <div data-aos="fade-left" data-aos-delay="100" class="flex flex-col items-center lg:items-start text-center lg:text-left w-full">
-          <h2 class="section-title mb-2">About Me</h2>
-          <span class="gold-line mb-6"></span>
+          <h2 class="section-display mb-4" style="font-size: clamp(2rem, 5vw, 4.5rem)">About.</h2>
+          <div class="editorial-divider"></div>
 
           <p class="font-inter leading-relaxed mb-4" style="color: var(--text-muted)">
             I am an Informatics Engineering student at Universitas Riau, Pekanbaru with a keen interest in web application development, mobile development, UI/UX design, and software engineering.
@@ -321,9 +291,9 @@
   <!-- ===================== EDUCATION ===================== -->
   <section id="education" class="section-pad">
     <div class="max-w-4xl mx-auto px-5 lg:px-8">
-      <div class="text-center mb-12" data-aos="fade-up">
-        <h2 class="section-title mb-2">Education</h2>
-        <span class="gold-line mx-auto"></span>
+      <div class="mb-12" data-aos="fade-up">
+        <h2 class="section-display">Education.</h2>
+        <div class="editorial-divider"></div>
       </div>
 
       <div class="tl-wrap" data-aos="fade-up" data-aos-delay="100">
@@ -381,9 +351,9 @@
   <!-- ===================== SKILLS ===================== -->
   <section id="skills" class="section-pad" style="background: var(--bg-surface)">
     <div class="max-w-7xl mx-auto px-5 lg:px-8">
-      <div class="text-center mb-10" data-aos="fade-up">
-        <h2 class="section-title mb-2">Skills</h2>
-        <span class="gold-line mx-auto"></span>
+      <div class="mb-10" data-aos="fade-up">
+        <h2 class="section-display">Skills.</h2>
+        <div class="editorial-divider"></div>
       </div>
 
       <!-- Tabs -->
@@ -437,9 +407,9 @@
   <!-- ===================== PORTFOLIO ===================== -->
   <section id="portfolio" class="section-pad">
     <div class="max-w-7xl mx-auto px-5 lg:px-8">
-      <div class="text-center mb-10" data-aos="fade-up">
-        <h2 class="section-title mb-2">Portfolio Projects</h2>
-        <span class="gold-line mx-auto mb-6"></span>
+      <div class="mb-10" data-aos="fade-up">
+        <h2 class="section-display">Projects.</h2>
+        <div class="editorial-divider"></div>
       </div>
 
       <!-- Filters -->
@@ -603,9 +573,9 @@
   <!-- ===================== CERTIFICATES ===================== -->
   <section id="certificates" class="section-pad" style="background: var(--bg-surface)">
     <div class="max-w-7xl mx-auto px-5 lg:px-8">
-      <div class="text-center mb-10" data-aos="fade-up">
-        <h2 class="section-title mb-2">Certificates</h2>
-        <span class="gold-line mx-auto"></span>
+      <div class="mb-10" data-aos="fade-up">
+        <h2 class="section-display">Certificates.</h2>
+        <div class="editorial-divider"></div>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto" style="align-items: stretch;">
@@ -779,9 +749,9 @@
   <!-- ===================== EXPERIENCE ===================== -->
   <section id="experience" class="section-pad">
     <div class="max-w-4xl mx-auto px-5 lg:px-8">
-      <div class="text-center mb-12" data-aos="fade-up">
-        <h2 class="section-title mb-2">Experience &amp; Organizations</h2>
-        <span class="gold-line mx-auto"></span>
+      <div class="mb-12" data-aos="fade-up">
+        <h2 class="section-display">Experience.</h2>
+        <div class="editorial-divider"></div>
       </div>
 
       <div class="tl-wrap" data-aos="fade-up" data-aos-delay="100">
@@ -863,8 +833,8 @@
   <!-- ===================== SOCIAL MEDIA ===================== -->
   <section id="social" class="section-pad" style="background: var(--bg-surface)">
     <div class="max-w-3xl mx-auto px-5 text-center" data-aos="fade-up">
-      <h2 class="section-title mb-2">Let's Connect</h2>
-      <span class="gold-line mx-auto mb-6"></span>
+      <h2 class="section-display mb-4" style="font-size: clamp(2rem, 6vw, 5rem)">Let's Connect.</h2>
+      <div class="editorial-divider" style="margin: 1rem auto 1.5rem"></div>
       <p class="font-inter mb-8" style="color: var(--text-muted)">Find me on these platforms and let's build something great together.</p>
 
       <div class="flex justify-center flex-wrap gap-4">
@@ -887,12 +857,16 @@
   <!-- ===================== CONTACT ===================== -->
   <section id="contact" class="section-pad">
     <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <!-- Editorial CTA heading -->
+      <div class="mb-14 overflow-hidden" data-aos="fade-up">
+        <h2 class="section-display" style="font-size: clamp(2.5rem, 9vw, 11rem)">Let's Work<br><span class="gold">Together.</span></h2>
+        <div class="editorial-divider"></div>
+      </div>
+
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 items-start">
 
         <!-- Left info -->
         <div data-aos="fade-right">
-          <h2 class="section-title mb-2">Get in Touch</h2>
-          <span class="gold-line mb-6"></span>
           <p class="font-inter leading-relaxed mb-8" style="color: var(--text-muted)">
             Interested in collaborating, have a question, or just want to say hi? Don't hesitate to reach out.
           </p>
